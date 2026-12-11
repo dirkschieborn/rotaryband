@@ -1,10 +1,11 @@
-title: "Gig SCD"
+title: "Weihnachtsfeier SCD"
 date: 2026-12-11
 sets:
-  - name: "Hauptset"
+  - name: "Programm"
     songs:
       - slug: seven-nation-army
       - slug: son-of-a-preacher-man
+      - title: "Begrüßung"
       - slug: everybody-needs-somebody
       - slug: sweet-home-chicago
       - slug: knock-on-wood
@@ -13,16 +14,7 @@ sets:
       - slug: mustang-sally
       - slug: old-time-rock-and-roll
       - slug: long-train-runnin
-      - slug: mystery-train
-      - slug: lay-down-sally
-      - title: "Just a Gigolo"
-      - slug: baker-street
+      - title: "Ansprache – Vorstellung Band 2026"
+      - title: "Just a Gigolo (Louis Prima, 1945)"
       - slug: you-can-leave-your-hat-on
-  - name: "Separater Programmpunkt"
-    separat: true
-    songs:
-      - slug: wir-fraun-von-inner-wheel
-        note: "nur Piano – läuft außerhalb der Setliste"
-  - name: "Zugabe"
-    songs:
       - slug: sexy
