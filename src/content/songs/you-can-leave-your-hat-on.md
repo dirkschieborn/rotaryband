@@ -7,6 +7,8 @@ status: in-arbeit
 sheets:
   - src: /sheets/you-can-leave-your-hat-on-songsheet.pdf
     label: Songsheet von Eckhard – Text & Akkorde (1 Seite)
+  - src: /sheets/you-can-leave-your-hat-on-dropzone-sheet.pdf
+    label: Handschriftliches Sheet aus der Dropzone-Mappe – Intro-Riff, Interlude, Ending (1 Seite)
 ---
 
 ## Akkorde
@@ -71,5 +73,6 @@ Letzte Zeile: „Darling just do it…" – Schluss auf C.
 - Strophen bleiben auf **C** – der Groove und der Bläser-Riff tragen, lieber weniger spielen.
 - **Interlude**: Pendel **C7no3 ↔ Cm/Eb** (der Bass geht auf Eb), aufgelöst mit G7#5#9 → C.
 - Refrain 2 und Outro laufen über **Bb – F – C**.
+- Das handschriftliche Dropzone-Sheet (siehe Noten oben) zeigt Intro-Riff, Interlude-Figur (über C – Bb – F, 4×) und ein **Ending mit Fermaten: F7 – C7**.
 
 > **Quelle:** Songsheet von Eckhard (Mail vom 15.11.2026, „Die Rotary Band_Songs + Chords", Nr. 111).
